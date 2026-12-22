@@ -1,175 +1,175 @@
-# SwiftGrid — CONNEXION '26 Real World Problem Solving (Stage 01 POC)
+<p align="center">
+  <img src="./assets/hero-banner.png" alt="CONNEXION '26 Stage 01 Hero Banner" width="100%" />
+</p>
 
-> **Event:** CONNEXION '26 – Real World Problem Solving (Stage 01: Preliminary Development Round)  
-> **Format:** Web Application Proof of Concept (POC)  
-> **Submission Window:** December 22, 2026 (9:00 PM – 12:00 AM +0530)  
-> **Organization / Branding:** Swift Studios (`swiftstudio.ct.ws` / `swiftdev.kesug.com`) & NJ Edits / NJ Editz
+<h1 align="center">[YOUR PROJECT TITLE]</h1>
 
----
+<p align="center">
+  <strong>CONNEXION '26 – Real World Problem Solving • Stage 01: Preliminary Development Round</strong>
+</p>
 
-## Table of Contents
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&lines=3-Hour+Real+World+Problem+Solving+Sprint+(9%3A00+PM+%E2%80%93+12%3A00+AM);Theme-Adaptive+Web+POC+%E2%80%A2+Liquid+Glass+UI+%26+60fps+Motion;Built+for+Speed%2C+Clarity%2C+and+Judge+Evaluation" alt="Animated Typing Banner" />
+</p>
 
-- [SwiftGrid — CONNEXION '26 Real World Problem Solving (Stage 01 POC)](#swiftgrid--connexion-26-real-world-problem-solving-stage-01-poc)
-  - [Table of Contents](#table-of-contents)
-  - [Project Overview](#project-overview)
-  - [Team \& Submission Details](#team--submission-details)
-  - [Problem Statement](#problem-statement)
-  - [Proposed Solution](#proposed-solution)
-  - [Key Features](#key-features)
-  - [System Architecture](#system-architecture)
-  - [Tech Stack, Databases \& APIs](#tech-stack-databases--apis)
-  - [AI Tool Disclosures](#ai-tool-disclosures)
-  - [Setup \& Installation Instructions](#setup--installation-instructions)
-    - [Prerequisites](#prerequisites)
-    - [Local Setup](#local-setup)
-  - [Testing \& Verification](#testing--verification)
-  - [Compliance \& Fair Play Checklist](#compliance--fair-play-checklist)
-  - [Future Improvements (Stage 02 Roadmap)](#future-improvements-stage-02-roadmap)
+<p align="center">
+  <img src="https://img.shields.io/badge/Event-CONNEXION%20%2726-0ea5e9?style=for-the-badge" alt="CONNEXION '26" />
+  <img src="https://img.shields.io/badge/Round-Stage%2001%20POC-a855f7?style=for-the-badge" alt="Stage 01 POC" />
+  <img src="https://img.shields.io/badge/Format-Web%20App%20Only-10b981?style=for-the-badge" alt="Web Application Only" />
+  <img src="https://img.shields.io/badge/Window-9%3A00%20PM%20%E2%80%93%2012%3A00%20AM-f59e0b?style=for-the-badge" alt="Sprint Window" />
+  <img src="https://img.shields.io/badge/Status-Submission%20Ready-22c55e?style=for-the-badge" alt="Status" />
+</p>
 
----
+<p align="center">
+  <a href="#scenario-drop-in-900-pm-reveal">Scenario</a> •
+  <a href="#team--submission-details">Team</a> •
+  <a href="#proposed-solution--key-features">Features</a> •
+  <a href="#animations--visual-polish">Motion & UI</a> •
+  <a href="#system-architecture">Architecture</a> •
+  <a href="#tech-stack-databases--apis">Tech Stack</a> •
+  <a href="#ai-tool-disclosures">AI Disclosures</a> •
+  <a href="#setup--installation">Setup</a> •
+  <a href="#stage-02-roadmap">Roadmap</a>
+</p>
 
-## Project Overview
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,50:a855f7,100:0f172a&height=3&section=header" width="100%" />
 
-**SwiftGrid** is a web-based Proof of Concept (POC) developed for **CONNEXION '26 – Real World Problem Solving (Stage 01: Preliminary Development Round)** within the 3-hour sprint window (9:00 PM – 12:00 AM). Built strictly as a web application (no mobile app submission), it demonstrates end-to-end problem intake, structured triage, real-time status tracking, and exportable reporting tailored to the official competition theme released at 9:00 PM.
+## Scenario Drop-In (9:00 PM Reveal)
+
+> Built as a rapid, judge-ready **Web Application Proof of Concept (POC)** for the 3-hour **CONNEXION '26** sprint. Replace the bracketed fields immediately when the official scenario is announced at **9:00 PM**.
+
+| Field | 9:00 PM Official Details |
+| :--- | :--- |
+| **Official Theme / Scenario** | `[Paste exact CONNEXION '26 theme released at 9:00 PM]` |
+| **Problem Statement** | `[1–3 sentences describing the real-world pain point, affected users, and urgency]` |
+| **Core POC Loop** | `[User Input] ➔ [Processing / Validation / Logic] ➔ [Interactive Result / Export]` |
+| **Live Web Demo** | `[https://your-live-web-url]` |
+| **Submission Date** | December 22, 2026 (9:00 PM – 12:00 AM +0530) |
 
 ---
 
 ## Team & Submission Details
 
-| Field | Details |
+| Attribute | Details |
 | :--- | :--- |
-| **Team / Studio** | Swift Studios (`Team Bitverse` / `SwiftDevStudio`) |
+| **Team / Studio** | Swift Studios (`swiftstudio.ct.ws` / `swiftdev.kesug.com`) • NJ Edits / NJ Editz |
 | **Lead Developer** | P.L. Navindu Jayashanka (Navindu Jayashanka) |
-| **Academic Background** | St. Thomas' College, Matale (Grade 10-E) • Java Institute for Advanced Technology, Kurunegala (Cohort 10) |
-| **Competition Theme** | *(Update immediately at 9:00 PM with the official CONNEXION '26 theme)* |
-| **Live Web URL** | *(Add deployed web app link if hosted)* |
-| **GitHub Repository** | `https://github.com/navindujayashanka/<repo-name>` |
-| **ZIP Archive** | Included in portal upload alongside source code and documentation |
+| **Institution** | St. Thomas' College, Matale (Grade 10-E) • Java Institute for Advanced Technology, Kurunegala (Cohort 10) |
+| **GitHub Repository** | `https://github.com/navindujayashanka/[REPO_NAME]` |
+| **ZIP Archive** | `[project-name-connexion26-stage01.zip]` (uploaded via official portal) |
 
 ---
 
-## Problem Statement
+## Proposed Solution & Key Features
 
-*(Replace this section with the exact problem prompt released at 9:00 PM.)*
+A responsive, **browser-only** web application engineered so judges can test the entire solution in under 30 seconds:
 
-Real-world operational workflows often suffer from fragmented intake channels, delayed prioritization, poor auditability, and lack of actionable visibility for decision-makers. During high-pressure incidents or resource-constrained operations, teams need a lightweight, browser-accessible workspace that captures structured submissions, validates data immediately, and produces clear summaries without requiring native mobile installations.
-
----
-
-## Proposed Solution
-
-SwiftGrid provides a responsive, browser-first web application POC featuring:
-
-1. **Structured Intake & Validation:** Captures theme-aligned problem records with required metadata, severity/priority tags, and instant client/server validation.
-2. **Triage & Workflow Board:** Organizes items across clear lifecycle states (`Queued`, `In Review`, `Actioned`, `Resolved`) with search and filtering.
-3. **Live Metrics & Reporting:** Summarizes counts, response readiness, and exportable JSON/CSV snapshots for judges and reviewers.
-4. **Resilient Persistence:** Supports local/database storage with clean seed data so evaluators can test immediately without manual setup friction.
+- **Scenario-Driven Workspace:** Purpose-built intake and action interface tailored strictly to `[OFFICIAL_THEME]`.
+- **Instant Validation & Error States:** Clear inline feedback with zero dead ends or silent failures.
+- **Live Filtering, Search & Triage:** Real-time state updates across workflow stages without full-page reloads.
+- **Judge Demo Mode:** Pre-loaded realistic sample data + one-click reset for effortless live evaluation.
+- **Exportable Snapshots:** Download structured JSON/CSV reports directly from the browser.
+- **100% Web Compliant:** Runs in modern desktop and mobile browsers—no native mobile app binaries submitted.
 
 ---
 
-## Key Features
+## Animations & Visual Polish
 
-- **Web-Only Architecture:** Runs directly in modern desktop and mobile browsers with zero native app dependencies.
-- **Role-Ready Dashboard:** Clean glassmorphic dark/light-friendly UI with keyboard-accessible controls and responsive layouts.
-- **Theme-Aligned Workflow Engine:** Modular domain config (`config/theme.js` or equivalent) so core logic adapts cleanly to the 9:00 PM prompt.
-- **Audit Trail & Export:** Timestamped activity log plus one-click JSON/CSV export for offline review.
-- **Demo / Seed Mode:** Pre-populated sample records and reset option for rapid judging walkthroughs.
+Designed with a sleek **Liquid Glass & Neon** aesthetic that stays fast and accessible:
+
+- **Glassmorphic Surfaces:** Translucent cards (`backdrop-filter: blur`) with subtle cyan-to-violet border highlights.
+- **Staggered Micro-Interactions:** Smooth entrance choreography, hover elevation, and tactile button press states.
+- **Live Motion Telemetry:** Animated progress indicators, counters, and state transitions respecting `prefers-reduced-motion`.
+- **Optional Audio Feedback:** Subtle Web Audio API interaction cues (user-triggered and muteable).
 
 ---
 
 ## System Architecture
 
+<p align="center">
+  <img src="./assets/architecture.png" alt="3D Glassmorphic Web Architecture" width="92%" />
+</p>
+
 ```text
-[Browser Client (HTML/CSS/JS or React)]
-               │
-               ▼  HTTPS / REST
-[Web Application Server (Node.js / PHP / Python)]
-               │
-               ├──► [Database Layer (MySQL / SQLite / JSON Store)]
-               └──► [Optional External APIs (Geocoding / Notifications)]
+[Browser Client (HTML5 / Tailwind / JS or React)]
+                      │
+                      ▼  HTTPS / REST JSON
+[Web Application Layer (Node.js / PHP / Flask)]
+                      │
+                      ├──► [Persistence (MySQL / SQLite / LocalStorage)]
+                      └──► [Optional External APIs (Fallback-Safe)]
 ```
 
 ---
 
 ## Tech Stack, Databases & APIs
 
-| Layer | Technology Used | Purpose |
+| Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Frontend** | HTML5, CSS3 (Tailwind CSS / Preline UI), Vanilla JS / React | Responsive web UI, state management, client validation |
-| **Backend** | Node.js (Express) / PHP / Flask *(match actual repo)* | Routing, validation, API endpoints, export handlers |
-| **Database** | SQLite / MySQL / D1 *(match actual repo)* | Persistent storage of records, statuses, and audit logs |
-| **APIs / Services** | *(List any external APIs used, or "None (self-contained POC)")* | Third-party integrations |
-| **Version Control** | Git & GitHub | Source history, branching, submission artifact |
+| **Frontend** | `[HTML5, CSS3, Tailwind CSS / React]` | Responsive web UI, animations, client validation |
+| **Backend / Logic** | `[Node.js / PHP / Python Flask]` | Request handling, business rules, export endpoints |
+| **Database / Storage** | `[MySQL / SQLite / Cloudflare D1 / LocalStorage]` | Persistent records and demo seed data |
+| **External APIs** | `[List APIs used, or "None (Self-Contained POC)"]` | Real-time integrations |
+| **Tooling** | Git, GitHub, `[VS Code / Antigravity / IntelliJ]` | Version control and rapid sprint delivery |
 
 ---
 
 ## AI Tool Disclosures
 
-Per CONNEXION '26 rules, every AI tool used during Stage 01 is disclosed below:
+In full compliance with **CONNEXION '26** rules, every AI tool utilized during Stage 01 is disclosed below:
 
-| Tool / Assistant | How It Was Utilized | Human Verification Performed |
+| AI Tool | How It Was Utilized | Human Verification Performed |
 | :--- | :--- | :--- |
-| **Gemini** | Drafted README structure, boilerplate templates, and edge-case checklists | Reviewed, edited, and verified against competition rules and actual code |
-| **Coding IDE / CLI Assistant** *(e.g., VS Code / Antigravity / Gemini CLI)* | Assisted with scaffolding components, CSS utility classes, and test fixtures | Manually inspected diffs, ran endpoints, and fixed logic/validation bugs |
-
-*(If no AI tools were used for a specific module, state that explicitly.)*
+| **Gemini** | Drafted documentation structure, generated hero & architecture banner graphics, and built sprint checklists | Reviewed, customized, and verified against official rules and actual repo code |
+| **`[Coding Assistant / IDE]`** | `[Scaffolding boilerplate, CSS motion utilities, debugging helpers]` | Manually inspected all diffs, tested live user flows, and validated outputs |
 
 ---
 
-## Setup & Installation Instructions
+## Setup & Installation
 
 ### Prerequisites
 
 - Git
-- Modern web browser (Chrome, Edge, Firefox)
-- Runtime matching your backend (e.g., Node.js 18+ / PHP 8.x / Python 3.11+)
+- Modern web browser (Chrome, Edge, or Firefox)
+- Runtime matching your stack (e.g., Node.js 18+ / PHP 8.x / Python 3.11+)
 
-### Local Setup
+### Local Quick Start
 
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/navindujayashanka/](https://github.com/navindujayashanka/)<repo-name>.git
-cd <repo-name>
+git clone [https://github.com/navindujayashanka/](https://github.com/navindujayashanka/)[REPO_NAME].git
+cd [REPO_NAME]
 
-# 2. Configure environment variables
+# 2. Configure environment variables (never commit real secrets)
 cp .env.example .env
-# Edit .env with local database/port values (never commit secrets)
 
-# 3. Install dependencies & initialize database
-# Node example:
+# 3. Install dependencies & start locally
 npm install
-npm run db:init
-
-# 4. Start the web application
 npm run dev
 ```
 
-Open the local URL printed in the terminal (for example, `http://localhost:3000`).
+Open the local URL printed in your terminal (e.g., `http://localhost:3000`).
 
 ---
 
-## Testing & Verification
+## Fair Play & Submission Checklist
 
-- **Functional Checks:** Verified form submission, validation errors, status transitions, search/filter queries, and CSV/JSON export.
-- **Browser Check:** Confirmed layout and interactive states on desktop viewport sizes (and mobile browser rendering, without shipping a mobile app).
-- **Known POC Limitations:** Authentication/RBAC, rate limiting, and high-concurrency queuing are stubbed or simplified for the 3-hour window.
-
----
-
-## Compliance & Fair Play Checklist
-
-- [x] Web application only (no mobile app binary submitted).
-- [x] All AI tools and their exact roles disclosed above.
-- [x] Complete source code pushed to the GitHub repository.
-- [x] Compressed ZIP archive matches the submitted repository state (excluding `node_modules`, `.env`, and build artifacts unless required).
-- [x] Project documentation includes title, team details, problem statement, solution, features, stack, AI disclosures, setup, and future improvements.
-- [x] Original work submitted before 12:00 AM.
+- [ ] **Web Application Only** (no mobile app submitted)
+- [ ] **9:00 PM Scenario** accurately documented above
+- [ ] **Complete Source Code** pushed to GitHub before 12:00 AM
+- [ ] **Compressed ZIP Archive** matches the final repository commit (excluding `node_modules` and `.env`)
+- [ ] **AI Tool Disclosures** updated with every tool actually used
+- [ ] **Original Work** verified—no unauthorized copying or plagiarism
 
 ---
 
-## Future Improvements (Stage 02 Roadmap)
+## Stage 02 Roadmap
 
-- **Authentication & Permissions:** Add role-based access control, session security, and organization workspaces.
-- **Scalable Persistence:** Migrate POC storage to production relational/edge databases with automated backups.
-- **Integrations & Alerts:** Connect webhooks, email/SMS notifications, and external data feeds.
-- **Observability & QA:** Add automated end-to-end tests, structured logging, and performance benchmarks.
+- **Authentication & RBAC:** Secure user accounts, role permissions, and organization workspaces.
+- **Production Persistence:** Full database migrations, automated backups, and rate limiting.
+- **Real-Time Alerts & Integrations:** Webhooks, email/SMS notifications, and external data pipelines.
+- **Automated Testing:** End-to-end test suite, accessibility audit, and performance profiling.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:38bdf8,100:0f172a&height=110&section=footer" width="100%" />
+</p>
