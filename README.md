@@ -2,7 +2,7 @@
   <img src="./assets/hero-banner.jpeg" alt="CONNEXION '26 Stage 01 Hero Banner" width="100%" />
 </p>
 
-<h1 align="center">[YOUR PROJECT TITLE]</h1>
+<h1 align="center">PhishGuard Lens</h1>
 
 <p align="center">
   <strong>CONNEXION '26 – Real World Problem Solving • Stage 01: Preliminary Development Round</strong>
