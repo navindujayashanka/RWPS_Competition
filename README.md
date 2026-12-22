@@ -54,9 +54,11 @@ Phishing attempts increasingly reach people through email, SMS, and malicious UR
 
 | Attribute | Details |
 | :--- | :--- |
-| **Team Name** | `[Add team name]` |
-| **Member 1** | `[Name and role]` |
-| **Member 2** | `[Name and role]` |
+| **Team Name** | Team Firewalls |
+| **Team Leader** | P.L. Navindu Jayashanka Liyanagei |
+| **Member 2** | H.P.G. Akain Sansilu Abeyrathna |
+| **Member 3** | G.G. Sudasna Nisankara Kulathunga |
+| **Member 4** | W.G. Janidu Erandika Weerawickrama |
 
 ---
 
@@ -158,6 +160,7 @@ In full compliance with **CONNEXION '26** rules, every AI tool utilized during S
 | **`[Coding Assistant / IDE]`** | `[Scaffolding boilerplate, CSS motion utilities, debugging helpers]` | Manually inspected all diffs, tested live user flows, and validated outputs |
 | **Copilot coding assistant** | Assisted with this PHP project-structure refactoring, shared helpers, and setup documentation | Review the changes and validate application behavior locally before submission |
 | **Copilot coding assistant (README update)** | Updated project documentation for the PhishGuard Lens theme, proposed solution, features, stack, and setup | Review project-specific claims and replace remaining placeholders before submission |
+| **Copilot coding assistant (team details update)** | Added the Team Firewalls leader and member details to the README | Confirm names and spelling before submission |
 
 ---
 
