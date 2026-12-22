@@ -1,0 +1,4 @@
+-- Optional template for fake local/demo data.
+-- Add INSERT statements after defining the corresponding tables in schema.sql.
+-- Example:
+-- INSERT INTO example_records (id) VALUES (1);

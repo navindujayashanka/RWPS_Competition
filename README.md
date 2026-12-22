@@ -91,13 +91,48 @@ Designed with a sleek **Liquid Glass & Neon** aesthetic that stays fast and acce
 </p>
 
 ```text
-[Browser Client (HTML5 / Tailwind / JS or React)]
-                      │
-                      ▼  HTTPS / REST JSON
-[Web Application Layer (Node.js / PHP / Flask)]
-                      │
-                      ├──► [Persistence (MySQL / SQLite / LocalStorage)]
-                      └──► [Optional External APIs (Fallback-Safe)]
+Browser (HTML, CSS, JavaScript)
+            │
+            ▼
+PHP application (index.php and api/)
+            │ PDO
+            ▼
+MySQL database (rwps_db)
+```
+
+### Folder Map
+
+```text
+.
+├── .gitignore
+├── api/
+│   ├── fetch.php
+│   ├── response.php
+│   └── submit.php
+├── assets/
+│   ├── css/
+│   │   ├── style.css
+│   │   └── tokens.css
+│   ├── images/
+│   │   └── .gitkeep
+│   └── js/
+│       └── app.js
+├── config/
+│   ├── app.php
+│   ├── db.example.php
+│   └── db.php            # Local only; ignored by Git
+├── database/
+│   ├── schema.sql
+│   └── seed.sql
+├── docs/
+│   └── ARCHITECTURE.md
+├── includes/
+│   ├── csrf.php
+│   ├── footer.php
+│   ├── header.php
+│   └── nav.php
+├── index.php
+└── README.md
 ```
 
 ---
@@ -106,11 +141,11 @@ Designed with a sleek **Liquid Glass & Neon** aesthetic that stays fast and acce
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Frontend** | `[HTML5, CSS3, Tailwind CSS / React]` | Responsive web UI, animations, client validation |
-| **Backend / Logic** | `[Node.js / PHP / Python Flask]` | Request handling, business rules, export endpoints |
-| **Database / Storage** | `[MySQL / SQLite / Cloudflare D1 / LocalStorage]` | Persistent records and demo seed data |
-| **External APIs** | `[List APIs used, or "None (Self-Contained POC)"]` | Real-time integrations |
-| **Tooling** | Git, GitHub, `[VS Code / Antigravity / IntelliJ]` | Version control and rapid sprint delivery |
+| **Frontend** | HTML5, CSS3, vanilla JavaScript | Responsive browser UI |
+| **Backend / Logic** | PHP 8+ with PDO | Page rendering and JSON endpoints |
+| **Database** | MySQL 8+ | Local application data |
+| **APIs** | Internal JSON endpoints in `api/` | Application requests |
+| **Tooling** | Git, GitHub, VS Code | Version control and sprint delivery |
 
 ---
 
@@ -122,6 +157,7 @@ In full compliance with **CONNEXION '26** rules, every AI tool utilized during S
 | :--- | :--- | :--- |
 | **Gemini** | Drafted documentation structure, generated hero & architecture banner graphics, and built sprint checklists | Reviewed, customized, and verified against official rules and actual repo code |
 | **`[Coding Assistant / IDE]`** | `[Scaffolding boilerplate, CSS motion utilities, debugging helpers]` | Manually inspected all diffs, tested live user flows, and validated outputs |
+| **Copilot coding assistant** | Assisted with this PHP project-structure refactoring, shared helpers, and setup documentation | Review the changes and validate application behavior locally before submission |
 
 ---
 
@@ -130,28 +166,24 @@ In full compliance with **CONNEXION '26** rules, every AI tool utilized during S
 ### Prerequisites
 
 - Git
+- PHP 8+ with PDO and the PDO MySQL driver
+- MySQL 8+ and MySQL Workbench
 - Modern web browser (Chrome, Edge, or Firefox)
-- Runtime matching your stack (e.g., Node.js 18+ / PHP 8.x / Python 3.11+)
 
 ### Local Setup Instructions
 
-Copy `config/db.example.php` to `config/db.php`, enter your own MySQL credentials, then run `database/schema.sql` in MySQL Workbench.
+1. Clone the repository and open its root directory.
+2. Copy `config/db.example.php` to `config/db.php` and enter your own MySQL credentials. The local config is Git-ignored; never commit it.
+3. In MySQL Workbench, connect to `localhost:3306` as `root` (use your own password), then open and run `database/schema.sql`. It creates and selects `rwps_db`.
+4. Start PHP's built-in server from the repository root:
 
-```bash
-# 1. Clone the repository
-git clone [https://github.com/navindujayashanka/](https://github.com/navindujayashanka/)[REPO_NAME].git
-cd [REPO_NAME]
+   ```sh
+   php -S localhost:8000
+   ```
 
-# 2. Configure environment variables (never commit real secrets)
-cp .env.example .env
+5. Visit `http://localhost:8000`.
 
-# 3. Install dependencies & start locally
-npm install
-npm run dev
-```
-
-Open the local URL printed in your terminal (e.g., `http://localhost:3000`).
-
+If the app is hosted under a subdirectory, set `APP_BASE_URL` in the PHP environment to that URL path.
 ---
 
 ## Fair Play & Submission Checklist
