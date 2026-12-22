@@ -133,7 +133,9 @@ In full compliance with **CONNEXION '26** rules, every AI tool utilized during S
 - Modern web browser (Chrome, Edge, or Firefox)
 - Runtime matching your stack (e.g., Node.js 18+ / PHP 8.x / Python 3.11+)
 
-### Local Quick Start
+### Local Setup Instructions
+
+Copy `config/db.example.php` to `config/db.php`, enter your own MySQL credentials, then run `database/schema.sql` in MySQL Workbench.
 
 ```bash
 # 1. Clone the repository
