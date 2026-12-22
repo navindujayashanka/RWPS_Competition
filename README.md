@@ -2,7 +2,7 @@
   <img src="./assets/hero-banner.jpeg" alt="CONNEXION '26 Stage 01 Hero Banner" width="100%" />
 </p>
 
-<h1 align="center">PhishGuard Lens</h1>
+<h1 align="center">PhishGuard Lens — AI-Powered Phishing Detection and Prevention (CONNEXION '26, Stage 01 POC)</h1>
 
 <p align="center">
   <strong>CONNEXION '26 – Real World Problem Solving • Stage 01: Preliminary Development Round</strong>
@@ -21,12 +21,12 @@
 </p>
 
 <p align="center">
-  <a href="#scenario-drop-in-900-pm-reveal">Scenario</a> •
+  <a href="#problem-statement">Problem</a> •
   <a href="#team--submission-details">Team</a> •
   <a href="#proposed-solution--key-features">Features</a> •
   <a href="#animations--visual-polish">Motion & UI</a> •
   <a href="#system-architecture">Architecture</a> •
-  <a href="#tech-stack-databases--apis">Tech Stack</a> •
+  <a href="#tech-stack--databases--apis-used">Tech Stack</a> •
   <a href="#ai-tool-disclosures">AI Disclosures</a> •
   <a href="#setup--installation">Setup</a> •
   <a href="#stage-02-roadmap">Roadmap</a>
@@ -34,17 +34,19 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,50:a855f7,100:0f172a&height=3&section=header" width="100%" />
 
-## Scenario Drop-In (9:00 PM Reveal)
+## Problem Statement
 
-> Built as a rapid, judge-ready **Web Application Proof of Concept (POC)** for the 3-hour **CONNEXION '26** sprint. Replace the bracketed fields immediately when the official scenario is announced at **9:00 PM**.
+**Theme:** Cybersecurity and Digital Protection — **Problem Area 1: AI-Powered Phishing Detection and Prevention**
 
 | Field | 9:00 PM Official Details |
 | :--- | :--- |
-| **Official Theme / Scenario** | `[Paste exact CONNEXION '26 theme released at 9:00 PM]` |
-| **Problem Statement** | `[1–3 sentences describing the real-world pain point, affected users, and urgency]` |
-| **Core POC Loop** | `[User Input] ➔ [Processing / Validation / Logic] ➔ [Interactive Result / Export]` |
-| **Live Web Demo** | `[https://your-live-web-url]` |
+| **Project** | PhishGuard Lens — AI-Powered Phishing Detection and Prevention |
+| **Stage** | CONNEXION '26, Stage 01 POC |
+| **Core POC Loop** | Paste an email, SMS, or URL → analyze risk → review indicators and safety guidance |
+| **Live Web Demo** | `[Add demo URL when available]` |
 | **Submission Date** | December 22, 2026 (9:00 PM – 12:00 AM +0530) |
+
+Phishing attempts increasingly reach people through email, SMS, and malicious URLs. Everyday users may have only seconds to decide whether to click, yet spoofed senders, urgent social-engineering language, and disguised links can make fraudulent messages difficult to distinguish from legitimate ones.
 
 ---
 
@@ -52,35 +54,32 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Team / Studio** | Swift Studios (`swiftstudio.ct.ws` / `swiftdev.kesug.com`) • NJ Edits / NJ Editz |
-| **Lead Developer** | P.L. Navindu Jayashanka (Navindu Jayashanka) |
-| **Institution** | St. Thomas' College, Matale (Grade 10-E) • Java Institute for Advanced Technology, Kurunegala (Cohort 10) |
-| **GitHub Repository** | `https://github.com/navindujayashanka/[REPO_NAME]` |
-| **ZIP Archive** | `[project-name-connexion26-stage01.zip]` (uploaded via official portal) |
+| **Team Name** | `[Add team name]` |
+| **Member 1** | `[Name and role]` |
+| **Member 2** | `[Name and role]` |
 
 ---
 
 ## Proposed Solution & Key Features
 
-A responsive, **browser-only** web application engineered so judges can test the entire solution in under 30 seconds:
+PhishGuard Lens lets users paste a suspicious email, SMS message, or URL and receive an AI-powered risk score from 0–100, a `Safe`, `Suspicious`, or `Phishing` verdict, highlighted red flags, a plain-English explanation, and recommended next steps. A scan-history dashboard backed by MySQL helps users review previous scans and summary statistics.
 
-- **Scenario-Driven Workspace:** Purpose-built intake and action interface tailored strictly to `[OFFICIAL_THEME]`.
-- **Instant Validation & Error States:** Clear inline feedback with zero dead ends or silent failures.
-- **Live Filtering, Search & Triage:** Real-time state updates across workflow stages without full-page reloads.
-- **Judge Demo Mode:** Pre-loaded realistic sample data + one-click reset for effortless live evaluation.
-- **Exportable Snapshots:** Download structured JSON/CSV reports directly from the browser.
-- **100% Web Compliant:** Runs in modern desktop and mobile browsers—no native mobile app binaries submitted.
+- **Multi-mode scanner:** Analyze email, SMS, or URL content.
+- **Risk score and verdict:** Show a 0–100 score with a color-coded `Safe`, `Suspicious`, or `Phishing` badge.
+- **Red-flag breakdown:** Surface urgency tactics, spoofed domains, suspicious links, and credential requests.
+- **Clear guidance:** Provide a plain-English AI explanation and practical safety actions.
+- **Persistent history:** Store scan history and summary stats in MySQL (`rwps_db`).
+- **Responsive dashboard:** Use a high-contrast cybersecurity interface across screen sizes.
 
 ---
 
 ## Animations & Visual Polish
 
-Designed with a sleek **Liquid Glass & Neon** aesthetic that stays fast and accessible:
+The interface will prioritize a clear, high-contrast cybersecurity dashboard:
 
-- **Glassmorphic Surfaces:** Translucent cards (`backdrop-filter: blur`) with subtle cyan-to-violet border highlights.
-- **Staggered Micro-Interactions:** Smooth entrance choreography, hover elevation, and tactile button press states.
-- **Live Motion Telemetry:** Animated progress indicators, counters, and state transitions respecting `prefers-reduced-motion`.
-- **Optional Audio Feedback:** Subtle Web Audio API interaction cues (user-triggered and muteable).
+- Color-coded results will be paired with text labels and explanations.
+- Scan input, findings, and recommended actions will be easy to distinguish.
+- Layout and motion will remain responsive and respect reduced-motion preferences.
 
 ---
 
@@ -137,15 +136,15 @@ MySQL database (rwps_db)
 
 ---
 
-## Tech Stack, Databases & APIs
+## Tech Stack / Databases / APIs Used
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Frontend** | HTML5, CSS3, vanilla JavaScript | Responsive browser UI |
-| **Backend / Logic** | PHP 8+ with PDO | Page rendering and JSON endpoints |
-| **Database** | MySQL 8+ | Local application data |
-| **APIs** | Internal JSON endpoints in `api/` | Application requests |
-| **Tooling** | Git, GitHub, VS Code | Version control and sprint delivery |
+| **Frontend** | HTML5, CSS3, JavaScript | Responsive scanning and dashboard UI |
+| **Backend / Logic** | PHP with PDO | Application logic and MySQL access |
+| **Database** | MySQL 8.0 (`rwps_db`) | Scan history and summary statistics |
+| **AI analysis API** | `[Add provider and model, or describe hybrid fallback logic]` | Risk analysis and plain-English explanation |
+| **Application API** | PHP JSON endpoints in `api/` | Scanner and history requests |
 
 ---
 
@@ -158,6 +157,7 @@ In full compliance with **CONNEXION '26** rules, every AI tool utilized during S
 | **Gemini** | Drafted documentation structure, generated hero & architecture banner graphics, and built sprint checklists | Reviewed, customized, and verified against official rules and actual repo code |
 | **`[Coding Assistant / IDE]`** | `[Scaffolding boilerplate, CSS motion utilities, debugging helpers]` | Manually inspected all diffs, tested live user flows, and validated outputs |
 | **Copilot coding assistant** | Assisted with this PHP project-structure refactoring, shared helpers, and setup documentation | Review the changes and validate application behavior locally before submission |
+| **Copilot coding assistant (README update)** | Updated project documentation for the PhishGuard Lens theme, proposed solution, features, stack, and setup | Review project-specific claims and replace remaining placeholders before submission |
 
 ---
 
@@ -167,14 +167,14 @@ In full compliance with **CONNEXION '26** rules, every AI tool utilized during S
 
 - Git
 - PHP 8+ with PDO and the PDO MySQL driver
-- MySQL 8+ and MySQL Workbench
+- MySQL 8.0 and MySQL Workbench or HeidiSQL
 - Modern web browser (Chrome, Edge, or Firefox)
 
 ### Local Setup Instructions
 
 1. Clone the repository and open its root directory.
 2. Copy `config/db.example.php` to `config/db.php` and enter your own MySQL credentials. The local config is Git-ignored; never commit it.
-3. In MySQL Workbench, connect to `localhost:3306` as `root` (use your own password), then open and run `database/schema.sql`. It creates and selects `rwps_db`.
+3. In MySQL Workbench or HeidiSQL, connect to `localhost:3306` as `root` (use your own password), then open and run `database/schema.sql`. It creates and selects `rwps_db`.
 4. Start PHP's built-in server from the repository root:
 
    ```sh
@@ -199,10 +199,11 @@ If the app is hosted under a subdirectory, set `APP_BASE_URL` in the PHP environ
 
 ## Stage 02 Roadmap
 
-- **Authentication & RBAC:** Secure user accounts, role permissions, and organization workspaces.
-- **Production Persistence:** Full database migrations, automated backups, and rate limiting.
-- **Real-Time Alerts & Integrations:** Webhooks, email/SMS notifications, and external data pipelines.
-- **Automated Testing:** End-to-end test suite, accessibility audit, and performance profiling.
+- **Browser extension:** Warn users about suspicious destinations during real-time link hovering.
+- **Email integrations:** Explore Gmail and Outlook plugins for in-context phishing checks.
+- **Multilingual detection:** Improve phishing detection for Sinhala, Tamil, and English.
+- **Threat intelligence:** Integrate domain reputation and threat-intelligence APIs.
+- **Accounts and alerts:** Add user accounts and configurable security notifications.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:38bdf8,100:0f172a&height=110&section=footer" width="100%" />
