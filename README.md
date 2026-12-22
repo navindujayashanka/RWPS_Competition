@@ -157,7 +157,6 @@ In full compliance with **CONNEXION '26** rules, every AI tool utilized during S
 | AI Tool | How It Was Utilized | Human Verification Performed |
 | :--- | :--- | :--- |
 | **Gemini** | Drafted documentation structure, generated hero & architecture banner graphics, and built sprint checklists | Reviewed, customized, and verified against official rules and actual repo code |
-| **`[Coding Assistant / IDE]`** | `[Scaffolding boilerplate, CSS motion utilities, debugging helpers]` | Manually inspected all diffs, tested live user flows, and validated outputs |
 | **Copilot coding assistant** | Assisted with this PHP project-structure refactoring, shared helpers, and setup documentation | Review the changes and validate application behavior locally before submission |
 | **Copilot coding assistant (README update)** | Updated project documentation for the PhishGuard Lens theme, proposed solution, features, stack, and setup | Review project-specific claims and replace remaining placeholders before submission |
 | **Copilot coding assistant (team details update)** | Added the Team Firewalls leader and member details to the README | Confirm names and spelling before submission |
