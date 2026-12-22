@@ -161,6 +161,10 @@ In full compliance with **CONNEXION '26** rules, every AI tool utilized during S
 | **Copilot coding assistant** | Assisted with this PHP project-structure refactoring, shared helpers, and setup documentation | Review the changes and validate application behavior locally before submission |
 | **Copilot coding assistant (README update)** | Updated project documentation for the PhishGuard Lens theme, proposed solution, features, stack, and setup | Review project-specific claims and replace remaining placeholders before submission |
 | **Copilot coding assistant (team details update)** | Added the Team Firewalls leader and member details to the README | Confirm names and spelling before submission |
+| **Figma AI agent** | Assisted in building the application design | Team to review design choices before implementation |
+| **Antigravity** | Assisted with PHP and CSS development | Team to review and test generated code |
+| **ChatGPT** | Assisted with prototype design concepts | Team to review concepts against project requirements |
+| **Gemini (prototype design)** | Assisted with prototype design concepts | Team to review concepts against project requirements |
 
 ---
 
