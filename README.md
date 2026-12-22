@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-banner.png" alt="CONNEXION '26 Stage 01 Hero Banner" width="100%" />
+  <img src="./assets/hero-banner.jpeg" alt="CONNEXION '26 Stage 01 Hero Banner" width="100%" />
 </p>
 
 <h1 align="center">[YOUR PROJECT TITLE]</h1>
@@ -87,7 +87,7 @@ Designed with a sleek **Liquid Glass & Neon** aesthetic that stays fast and acce
 ## System Architecture
 
 <p align="center">
-  <img src="./assets/architecture.png" alt="3D Glassmorphic Web Architecture" width="92%" />
+  <img src="./assets/architecture.jpeg" alt="3D Glassmorphic Web Architecture" width="92%" />
 </p>
 
 ```text
